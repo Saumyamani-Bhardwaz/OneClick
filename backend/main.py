@@ -523,7 +523,7 @@ def get_stats():
         ORDER BY count DESC
     """)
     user_executions = [{"user": row[0], "count": row[1]} for row in cursor.fetchall()]
-    
+    #code
     cursor.execute("""
         SELECT environment, COUNT(*) as count 
         FROM configurations 
